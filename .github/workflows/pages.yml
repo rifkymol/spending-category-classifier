@@ -1,0 +1,58 @@
+# The public static demo on GitHub Pages: synthetic data only, no backend, never reads a file
+# (CLAUDE.md's demo-only exception, PRIVACY.md). Built from the committed fixtures in
+# frontend/public/demo/ (backend/scripts/export_demo_fixtures.py); CI checks that they are up to date.
+# One-time setup by the repo owner: Settings → Pages → Source: GitHub Actions.
+name: Pages demo
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "frontend/**"
+      - "backend/scripts/export_demo_fixtures.py"
+      - "data/sample_transactions.csv"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build the static demo
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      # Also runs scripts/demo-csp.mjs (postbuild:demo); running it again is a no-op.
+      - run: npm run build:demo
+      - run: node scripts/demo-csp.mjs
+      - run: node scripts/check-demo.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: frontend/out
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

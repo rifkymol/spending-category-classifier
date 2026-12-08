@@ -212,5 +212,19 @@
   "sections.topMerchant": "top merchant {name}",
   "sections.toReview": "{count} to review",
 
-  "picker.other": "Other"
+  "picker.other": "Other",
+
+  "demo.banner": "Demo with synthetic data. Nothing here leaves your browser.",
+  "demo.bannerLink": "Self-host for your own statements →",
+  "demo.heading": "Try the demo",
+  "demo.sub": "Pick a synthetic sample. Every name and number in it is made up.",
+  "demo.privacy": "Runs in your browser, no server",
+  "demo.tryCsv": "Try the sample CSV",
+  "demo.tryCsvNote": "81 transactions from a CSV export, spending only",
+  "demo.tryPdf": "Try the sample BCA PDF",
+  "demo.tryPdfNote": "A BCA e-statement with a salary, so the 50/30/20 view has an income",
+  "demo.ownFile": "Have your own statement? Drop a file here or click.",
+  "demo.noFiles": "This demo doesn't process files. Self-host the app to use your own statements.",
+  "demo.loadError": "Could not load the sample. Please try again.",
+  "demo.note": "Demo: insights, the 50/30/20 view and the reports reflect the original sample. Your edits update the totals, chart and list."
 }

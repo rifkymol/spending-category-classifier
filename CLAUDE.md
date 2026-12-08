@@ -10,7 +10,7 @@ Classifier: keyword rules first, then a TF-IDF (`char_wb`, n-grams 2-5) plus Log
 
 **Milestone 1 is done when** `evaluate`, `train` and `predict` work from the CLI under `backend/` and the tests pass.
 
-Constraints: Windows 11 laptop, $0, local-first. Self-hosting only; no hosted deployment.
+Constraints: Windows 11 laptop, $0, local-first. Self-hosting only; no hosted deployment. **One narrow exception (approved by the user 2026-10-26):** a static, demo-only site on GitHub Pages with canned synthetic data and no backend. It never accepts, processes or transmits user files.
 
 ## Stack and layout
 

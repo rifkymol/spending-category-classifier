@@ -4,6 +4,7 @@ import CategoryPicker, { type PickerGroup } from "./CategoryPicker";
 import SegmentedControl from "./SegmentedControl";
 import YourCorrections from "./YourCorrections";
 import { CheckIcon } from "./icons";
+import { DEMO } from "@/lib/demo";
 import { formatIDR } from "@/lib/format";
 import { useLocale } from "@/lib/i18n";
 import { isFlagged, isMoneyIn, reviewProgress } from "@/lib/summary";
@@ -86,7 +87,8 @@ export default function TransactionsTable({ rows, onRelabel, onConfirm, filter, 
         <SegmentedControl label={t("tx.show")} options={filters} value={filter} onChange={onFilterChange} />
       </div>
 
-      <YourCorrections rows={rows} />
+      {/* The static demo remembers nothing (lib/labelsStore.demo.ts). */}
+      {!DEMO && <YourCorrections rows={rows} />}
 
       <div className="mt-5 flex flex-col gap-2 border-y border-line py-3 text-sm sm:flex-row sm:items-center sm:justify-between">
         <div aria-live="polite" className="flex items-center gap-3 text-ink-2">

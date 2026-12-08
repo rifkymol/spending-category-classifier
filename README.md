@@ -7,10 +7,19 @@
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-black)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: local-only](https://img.shields.io/badge/privacy-local--only-success)](PRIVACY.md)
+[![Live demo](https://img.shields.io/badge/demo-synthetic%20data-blueviolet)](https://rifkymol.github.io/spending-category-classifier/)
 
 Drop in a BCA e-statement PDF (or any CSV with a `description` column) and get every transaction sorted into **12 categories in three groups (Needs, Wants, Transfers)**, a donut chart of where the money went, and a CSV, Excel or PDF report. Rows the model is unsure about are flagged for you to check, and your corrections can train a personal model. Nothing is uploaded anywhere: no database, no cloud, no analytics.
 
 ![Results page: summary cards, donut chart and the categorized transaction table](docs/screenshots/results.png)
+
+## Live demo
+
+**[rifkymol.github.io/spending-category-classifier](https://rifkymol.github.io/spending-category-classifier/)** (available once GitHub Pages is enabled for the repo).
+
+A click-through of the full UI with **synthetic data only**: "Try the sample CSV" and "Try the sample BCA PDF" load the real classifier's output for the two made-up samples, precomputed by [`backend/scripts/export_demo_fixtures.py`](backend/scripts/export_demo_fixtures.py). The demo has no backend and never reads a file you drop on it; to use your own statements, self-host the app (below). In the demo, relabels update the totals, chart and list in your browser, while the insights, the 50/30/20 view and the downloadable reports stay those of the original sample.
+
+How it is built: `npm run build:demo` in `frontend/` (`NEXT_PUBLIC_DEMO=1`) writes a static export to `frontend/out/` under the `/spending-category-classifier` base path, with the API client and the corrections store swapped for stand-ins that have no API URL and no browser database. GitHub Pages can't send headers, so [`frontend/scripts/demo-csp.mjs`](frontend/scripts/demo-csp.mjs) adds a `<meta>` Content-Security-Policy to every page that allows only this site and the SHA-256 hashes of the page's own inline scripts, and [`frontend/scripts/check-demo.mjs`](frontend/scripts/check-demo.mjs) (`npm run check:demo`, run in CI) fails on any API origin, any external URL, the corrections database, a missing hash or a non-synthetic number in the fixtures. [`.github/workflows/pages.yml`](.github/workflows/pages.yml) deploys it on every push to `main` that touches the frontend or the samples. After changing the classifier, insights or reports, refresh the fixtures with `.venv\Scripts\python backend/scripts/export_demo_fixtures.py` (a test fails until you do).
 
 ## Quickstart
 

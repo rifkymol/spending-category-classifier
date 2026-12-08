@@ -12,6 +12,8 @@ import TransactionsTable, { type TxFilter } from "./TransactionsTable";
 import { DownloadIcon } from "./icons";
 import { REPORT_FORMATS, downloadReport, fetchInsights, type ReportFormat } from "@/lib/api";
 import { inBucket } from "@/lib/categories";
+import { loadSample, reportUrl, SAMPLES, type DemoSample } from "@/lib/demo";
+import { saveUrl } from "@/lib/download";
 import { formatIDR } from "@/lib/format";
 import { formatDate, useLocale, type Locale } from "@/lib/i18n";
 import { saveLabel } from "@/lib/labelsStore";
@@ -27,6 +29,9 @@ interface Props {
   initialInsightsLocale: Locale;
   /** How many remembered corrections went with the upload (0 when none or switched off). */
   labelsUsed: number;
+  /** The static demo's sample (lib/demo.ts): insights and reports come from its precomputed files,
+   * never from an API. Null in the self-hosted app. */
+  demoSample: DemoSample | null;
   onChange: (rows: Row[]) => void;
   onReset: () => void;
 }
@@ -70,6 +75,7 @@ export default function Results({
   initialInsights,
   initialInsightsLocale,
   labelsUsed,
+  demoSample,
   onChange,
   onReset,
 }: Props) {
@@ -109,6 +115,20 @@ export default function Results({
     const current = shown.current;
     if (current.rows === rows && current.income === incomeOverride && current.locale === locale) return;
     const controller = new AbortController();
+    if (demoSample) {
+      // The demo has no API: edits and an entered income keep the precomputed insights (a note
+      // says so); a language switch loads the sample's insights in that language.
+      if (current.locale === locale) return;
+      loadSample(demoSample, locale, controller.signal)
+        .then((result) => {
+          shown.current = { rows, income: incomeOverride, locale };
+          if (result.insights) setInsights(result.insights);
+        })
+        .catch(() => {
+          if (!controller.signal.aborted) setInsightsStale(true);
+        });
+      return () => controller.abort();
+    }
     const timer = setTimeout(async () => {
       try {
         const next = await fetchInsights(rows, incomeOverride, locale, controller.signal);
@@ -125,13 +145,18 @@ export default function Results({
       clearTimeout(timer);
       controller.abort();
     };
-  }, [rows, incomeOverride, locale]);
+  }, [rows, incomeOverride, locale, demoSample]);
 
   async function download() {
     setDownloading(true);
     setError(null);
     try {
-      await downloadReport(rows, format, incomeOverride, locale);
+      if (demoSample) {
+        const name = SAMPLES[demoSample].fileName.replace(/\.\w+$/, "");
+        saveUrl(reportUrl(demoSample, format, locale), `${name}-report.${format}`);
+      } else {
+        await downloadReport(rows, format, incomeOverride, locale);
+      }
     } catch (e) {
       setError(e instanceof Error ? e.message : t("results.reportError"));
     } finally {
@@ -245,6 +270,12 @@ export default function Results({
       {error && (
         <p role="alert" className="-mt-8 rounded-lg bg-danger-soft px-4 py-3 text-sm text-danger">
           {error}
+        </p>
+      )}
+
+      {demoSample && (
+        <p role="note" className="-mt-8 rounded-lg bg-subtle px-4 py-3 text-sm text-ink-2">
+          {t("demo.note")}
         </p>
       )}
 

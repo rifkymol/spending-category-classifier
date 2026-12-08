@@ -5,12 +5,15 @@
   "scripts": {
     "dev": "cross-env NEXT_TELEMETRY_DISABLED=1 next dev -H 127.0.0.1 -p 3000",
     "build": "cross-env NEXT_TELEMETRY_DISABLED=1 next build",
+    "build:demo": "cross-env NEXT_PUBLIC_DEMO=1 NEXT_TELEMETRY_DISABLED=1 next build",
+    "postbuild:demo": "node scripts/demo-csp.mjs",
     "start": "cross-env NEXT_TELEMETRY_DISABLED=1 next start -H 127.0.0.1 -p 3000",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "check:i18n": "node scripts/check-i18n.mjs",
     "check:storage": "node scripts/check-storage.mjs",
-    "check:csp": "node scripts/check-csp.mjs"
+    "check:csp": "node scripts/check-csp.mjs",
+    "check:demo": "node scripts/check-demo.mjs"
   },
   "dependencies": {
     "next": "16.4.2",

@@ -1,0 +1,1332 @@
+{
+ "rows": [
+  {
+   "id": 0,
+   "date": "2026-09-01",
+   "description": "GRAB*FOOD 2309011234",
+   "amount": 45000.0,
+   "direction": null,
+   "predicted": "eating_out",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 1,
+   "date": "2026-09-02",
+   "description": "GOFOOD KFC SUDIRMAN",
+   "amount": 62000.0,
+   "direction": null,
+   "predicted": "eating_out",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 2,
+   "date": "2026-09-02",
+   "description": "QRIS KOPI KENANGAN JKT",
+   "amount": 28000.0,
+   "direction": null,
+   "predicted": "eating_out",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 3,
+   "date": "2026-09-03",
+   "description": "MCD DELIVERY 00112",
+   "amount": 54000.0,
+   "direction": null,
+   "predicted": "eating_out",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 4,
+   "date": "2026-09-04",
+   "description": "KFC SENAYAN CARD 22",
+   "amount": 89000.0,
+   "direction": null,
+   "predicted": "eating_out",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 5,
+   "date": "2026-09-04",
+   "description": "STARBUCKS RESERVE 4411",
+   "amount": 75000.0,
+   "direction": null,
+   "predicted": "eating_out",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 6,
+   "date": "2026-09-05",
+   "description": "RM PADANG SEDAP 3321",
+   "amount": 40000.0,
+   "direction": null,
+   "predicted": "eating_out",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 7,
+   "date": "2026-09-05",
+   "description": "GRAB RIDE 9911223",
+   "amount": 22000.0,
+   "direction": null,
+   "predicted": "transport",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 8,
+   "date": "2026-09-06",
+   "description": "GOJEK RIDE 1234",
+   "amount": 18000.0,
+   "direction": null,
+   "predicted": "transport",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 9,
+   "date": "2026-09-06",
+   "description": "MRT JAKARTA TAP 5521",
+   "amount": 8000.0,
+   "direction": null,
+   "predicted": "transport",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 10,
+   "date": "2026-09-07",
+   "description": "TRANSJAKARTA TOPUP 7742",
+   "amount": 100000.0,
+   "direction": null,
+   "predicted": "transport",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 11,
+   "date": "2026-09-07",
+   "description": "SHELL V-POWER SPBU 3311",
+   "amount": 150000.0,
+   "direction": null,
+   "predicted": "transport",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 12,
+   "date": "2026-09-08",
+   "description": "PERTAMINA PERTAMAX 0021",
+   "amount": 200000.0,
+   "direction": null,
+   "predicted": "transport",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 13,
+   "date": "2026-09-08",
+   "description": "GO RIDE 66120",
+   "amount": 15000.0,
+   "direction": null,
+   "predicted": "transport",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 14,
+   "date": "2026-09-09",
+   "description": "GRAB CAR 1001",
+   "amount": 64000.0,
+   "direction": null,
+   "predicted": "transport",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 15,
+   "date": "2026-09-09",
+   "description": "SHOPEE PAY 2209981",
+   "amount": 120000.0,
+   "direction": null,
+   "predicted": "shopping",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 16,
+   "date": "2026-09-10",
+   "description": "TOKOPEDIA 55612",
+   "amount": 250000.0,
+   "direction": null,
+   "predicted": "shopping",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 17,
+   "date": "2026-09-10",
+   "description": "LAZADA ID ORDER 7781",
+   "amount": 180000.0,
+   "direction": null,
+   "predicted": "shopping",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 18,
+   "date": "2026-09-11",
+   "description": "BLIBLI.COM 44120",
+   "amount": 310000.0,
+   "direction": null,
+   "predicted": "shopping",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 19,
+   "date": "2026-09-11",
+   "description": "TIKTOK SHOP 9921",
+   "amount": 95000.0,
+   "direction": null,
+   "predicted": "shopping",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 20,
+   "date": "2026-09-12",
+   "description": "SHOPEE 1182231",
+   "amount": 76000.0,
+   "direction": null,
+   "predicted": "shopping",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 21,
+   "date": "2026-09-12",
+   "description": "TOKOPEDIA TOPUP 44",
+   "amount": 50000.0,
+   "direction": null,
+   "predicted": "shopping",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 22,
+   "date": "2026-09-13",
+   "description": "PLN PREPAID 1234567890",
+   "amount": 100000.0,
+   "direction": null,
+   "predicted": "bills",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 23,
+   "date": "2026-09-13",
+   "description": "INDIHOME BILL 0098",
+   "amount": 375000.0,
+   "direction": null,
+   "predicted": "bills",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 24,
+   "date": "2026-09-14",
+   "description": "TELKOMSEL PULSA 081234",
+   "amount": 50000.0,
+   "direction": null,
+   "predicted": "bills",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 25,
+   "date": "2026-09-14",
+   "description": "PDAM AIR BULAN 09",
+   "amount": 85000.0,
+   "direction": null,
+   "predicted": "bills",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 26,
+   "date": "2026-09-15",
+   "description": "BPJS KETENAGAKERJAAN 2201",
+   "amount": 120000.0,
+   "direction": null,
+   "predicted": "bills",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 27,
+   "date": "2026-09-16",
+   "description": "PLN TOKEN LISTRIK 11223",
+   "amount": 200000.0,
+   "direction": null,
+   "predicted": "bills",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 28,
+   "date": "2026-09-17",
+   "description": "TELKOMSEL DATA 2209",
+   "amount": 100000.0,
+   "direction": null,
+   "predicted": "bills",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 29,
+   "date": "2026-09-02",
+   "description": "INDOMARET CIPUTAT 2231",
+   "amount": 87500.0,
+   "direction": null,
+   "predicted": "groceries",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 30,
+   "date": "2026-09-04",
+   "description": "ALFAMART KEMANG 0098",
+   "amount": 42000.0,
+   "direction": null,
+   "predicted": "groceries",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 31,
+   "date": "2026-09-06",
+   "description": "SUPERINDO CIBUBUR 5512",
+   "amount": 315000.0,
+   "direction": null,
+   "predicted": "groceries",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 32,
+   "date": "2026-09-09",
+   "description": "HYPERMART PURI 7781",
+   "amount": 268000.0,
+   "direction": null,
+   "predicted": "groceries",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 33,
+   "date": "2026-09-12",
+   "description": "TRANSMART CEMPAKA 4410",
+   "amount": 190000.0,
+   "direction": null,
+   "predicted": "groceries",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 34,
+   "date": "2026-09-15",
+   "description": "LOTTE MART BINTARO 3301",
+   "amount": 402000.0,
+   "direction": null,
+   "predicted": "groceries",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 35,
+   "date": "2026-09-19",
+   "description": "PASAR MODERN BSD 1120",
+   "amount": 65000.0,
+   "direction": null,
+   "predicted": "groceries",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 36,
+   "date": "2026-09-15",
+   "description": "BPJS KESEHATAN 8831",
+   "amount": 150000.0,
+   "direction": null,
+   "predicted": "health",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 37,
+   "date": "2026-09-08",
+   "description": "APOTEK K-24 TEBET 1102",
+   "amount": 58000.0,
+   "direction": null,
+   "predicted": "health",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 38,
+   "date": "2026-09-11",
+   "description": "KIMIA FARMA SUDIRMAN 2209",
+   "amount": 73500.0,
+   "direction": null,
+   "predicted": "health",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 39,
+   "date": "2026-09-14",
+   "description": "GUARDIAN PLAZA SENAYAN 3310",
+   "amount": 96000.0,
+   "direction": null,
+   "predicted": "health",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 40,
+   "date": "2026-09-18",
+   "description": "KLINIK SEHAT CONTOH 4411",
+   "amount": 250000.0,
+   "direction": null,
+   "predicted": "health",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 41,
+   "date": "2026-09-21",
+   "description": "HALODOC 5521",
+   "amount": 85000.0,
+   "direction": null,
+   "predicted": "health",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 42,
+   "date": "2026-09-24",
+   "description": "RS CONTOH MEDIKA 6610",
+   "amount": 450000.0,
+   "direction": null,
+   "predicted": "health",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 43,
+   "date": "2026-09-01",
+   "description": "TRSF E-BANKING DB 0109/FTSCY/WS95001 PAK KOS CONTOH",
+   "amount": 2500000.0,
+   "direction": null,
+   "predicted": "housing",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 44,
+   "date": "2026-09-01",
+   "description": "BAYAR KOST MAWAR 0901",
+   "amount": 1800000.0,
+   "direction": null,
+   "predicted": "housing",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 45,
+   "date": "2026-09-05",
+   "description": "IPL APARTEMEN CONTOH 0912",
+   "amount": 350000.0,
+   "direction": null,
+   "predicted": "housing",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 46,
+   "date": "2026-09-10",
+   "description": "SEWA APARTEMEN CONTOH 2209",
+   "amount": 3200000.0,
+   "direction": null,
+   "predicted": "housing",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 47,
+   "date": "2026-09-20",
+   "description": "KOS PUTRI MELATI 1101",
+   "amount": 1500000.0,
+   "direction": null,
+   "predicted": "housing",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 48,
+   "date": "2026-09-25",
+   "description": "SEWA RUMAH CONTOH 0315",
+   "amount": 2750000.0,
+   "direction": null,
+   "predicted": "housing",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 49,
+   "date": "2026-09-15",
+   "description": "NETFLIX.COM 4421",
+   "amount": 186000.0,
+   "direction": null,
+   "predicted": "entertainment",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 50,
+   "date": "2026-09-16",
+   "description": "SPOTIFY P1 8812",
+   "amount": 59990.0,
+   "direction": null,
+   "predicted": "entertainment",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 51,
+   "date": "2026-09-13",
+   "description": "CINEMA XXI GANDARIA 1102",
+   "amount": 100000.0,
+   "direction": null,
+   "predicted": "entertainment",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 52,
+   "date": "2026-09-20",
+   "description": "CGV GRAND INDONESIA 2203",
+   "amount": 90000.0,
+   "direction": null,
+   "predicted": "entertainment",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 53,
+   "date": "2026-09-22",
+   "description": "STEAM GAMES 3304",
+   "amount": 150000.0,
+   "direction": null,
+   "predicted": "entertainment",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 54,
+   "date": "2026-09-23",
+   "description": "DISNEY PLUS HOTSTAR 4405",
+   "amount": 39000.0,
+   "direction": null,
+   "predicted": "entertainment",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 55,
+   "date": "2026-09-26",
+   "description": "VIDIO PREMIER 5506",
+   "amount": 29000.0,
+   "direction": null,
+   "predicted": "entertainment",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 56,
+   "date": "2026-09-21",
+   "description": "TRSF KE DANA 0812",
+   "amount": 75000.0,
+   "direction": null,
+   "predicted": "savings_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 57,
+   "date": "2026-09-03",
+   "description": "TOPUP OVO 0813 5511",
+   "amount": 200000.0,
+   "direction": null,
+   "predicted": "savings_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 58,
+   "date": "2026-09-07",
+   "description": "GOPAY TOPUP 2201",
+   "amount": 150000.0,
+   "direction": null,
+   "predicted": "savings_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 59,
+   "date": "2026-09-10",
+   "description": "TOP UP SHOPEEPAY 3302",
+   "amount": 100000.0,
+   "direction": null,
+   "predicted": "savings_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 60,
+   "date": "2026-09-14",
+   "description": "BIBIT REKSA DANA 4403",
+   "amount": 1000000.0,
+   "direction": null,
+   "predicted": "savings_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 61,
+   "date": "2026-09-18",
+   "description": "AJAIB SEKURITAS 5504",
+   "amount": 500000.0,
+   "direction": null,
+   "predicted": "savings_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 62,
+   "date": "2026-09-22",
+   "description": "FLIP TRANSFER 6605",
+   "amount": 300000.0,
+   "direction": null,
+   "predicted": "savings_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 63,
+   "date": "2026-09-17",
+   "description": "TRSF KE BCA BUDI SANTOSO",
+   "amount": 500000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 64,
+   "date": "2026-09-18",
+   "description": "TRSF KE MANDIRI ANI",
+   "amount": 250000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 65,
+   "date": "2026-09-18",
+   "description": "TRANSFER DARI BCA SITI",
+   "amount": 300000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 66,
+   "date": "2026-09-19",
+   "description": "QRIS TRANSFER IBU",
+   "amount": 400000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 67,
+   "date": "2026-09-19",
+   "description": "TRSF KE BNI RIZKI",
+   "amount": 150000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 68,
+   "date": "2026-09-23",
+   "description": "TRSF E-BANKING DB 2309/FTSCY/WS95023 DEWI CONTOH",
+   "amount": 350000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 69,
+   "date": "2026-09-20",
+   "description": "SETOR TUNAI ATM 2211",
+   "amount": 1000000.0,
+   "direction": null,
+   "predicted": "cash",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 70,
+   "date": "2026-09-20",
+   "description": "TARIK TUNAI ATM 1100",
+   "amount": 500000.0,
+   "direction": null,
+   "predicted": "cash",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 71,
+   "date": "2026-09-06",
+   "description": "TARIK TUNAI ATM CONTOH 3301",
+   "amount": 300000.0,
+   "direction": null,
+   "predicted": "cash",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 72,
+   "date": "2026-09-12",
+   "description": "ATM BCA TARIK 4402",
+   "amount": 200000.0,
+   "direction": null,
+   "predicted": "cash",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 73,
+   "date": "2026-09-24",
+   "description": "TARIK TUNAI 5503",
+   "amount": 400000.0,
+   "direction": null,
+   "predicted": "cash",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 74,
+   "date": "2026-09-28",
+   "description": "ATM CONTOH 6604",
+   "amount": 100000.0,
+   "direction": null,
+   "predicted": "cash",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 75,
+   "date": "2026-09-21",
+   "description": "BI-FAST TRANSFER REF 91",
+   "amount": 200000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 76,
+   "date": "2026-09-08",
+   "description": "KR OTOMATIS LLG-ANTAR BANK 2201",
+   "amount": 125000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 77,
+   "date": "2026-09-11",
+   "description": "SWITCHING DB BANK LAIN 3302",
+   "amount": 175000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 78,
+   "date": "2026-09-16",
+   "description": "TRSF E-BANKING DB 1609/FTSCY/WS95016",
+   "amount": 90000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 79,
+   "date": "2026-09-26",
+   "description": "TRANSFER ANTAR REKENING 5504",
+   "amount": 60000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  },
+  {
+   "id": 80,
+   "date": "2026-09-29",
+   "description": "BI-FAST DB TRANSFER 6605",
+   "amount": 80000.0,
+   "direction": null,
+   "predicted": "other_transfer",
+   "confidence": 1.0,
+   "needs_review": false,
+   "source": "rule"
+  }
+ ],
+ "summary": {
+  "total_rows": 81,
+  "needs_review": 0,
+  "total_amount": 25871990.0,
+  "by_category": [
+   {
+    "category": "groceries",
+    "count": 7,
+    "total_amount": 1369500.0,
+    "share": 0.0529
+   },
+   {
+    "category": "bills",
+    "count": 7,
+    "total_amount": 1030000.0,
+    "share": 0.0398
+   },
+   {
+    "category": "transport",
+    "count": 8,
+    "total_amount": 577000.0,
+    "share": 0.0223
+   },
+   {
+    "category": "health",
+    "count": 7,
+    "total_amount": 1162500.0,
+    "share": 0.0449
+   },
+   {
+    "category": "housing",
+    "count": 6,
+    "total_amount": 12100000.0,
+    "share": 0.4677
+   },
+   {
+    "category": "eating_out",
+    "count": 7,
+    "total_amount": 393000.0,
+    "share": 0.0152
+   },
+   {
+    "category": "shopping",
+    "count": 7,
+    "total_amount": 1081000.0,
+    "share": 0.0418
+   },
+   {
+    "category": "entertainment",
+    "count": 7,
+    "total_amount": 653990.0,
+    "share": 0.0253
+   },
+   {
+    "category": "savings_transfer",
+    "count": 7,
+    "total_amount": 2325000.0,
+    "share": 0.0899
+   },
+   {
+    "category": "people_transfer",
+    "count": 0,
+    "total_amount": 0.0,
+    "share": 0.0
+   },
+   {
+    "category": "cash",
+    "count": 6,
+    "total_amount": 2500000.0,
+    "share": 0.0966
+   },
+   {
+    "category": "other_transfer",
+    "count": 12,
+    "total_amount": 2680000.0,
+    "share": 0.1036
+   }
+  ],
+  "money_in_total": 0.0,
+  "money_in_count": 0
+ },
+ "insights": {
+  "cash_flow": {
+   "money_in": 0.0,
+   "money_in_count": 0,
+   "total_out": 25871990.0,
+   "out_count": 81,
+   "living_spend": 18366990.0,
+   "transfers_out": 7505000.0,
+   "left_over": null,
+   "moved_to_savings": 2325000.0,
+   "saved": null,
+   "savings_rate": null
+  },
+  "top_merchants": {
+   "by_total": [
+    {
+     "merchant": "Sewa Apartemen Contoh",
+     "count": 1,
+     "total": 3200000.0,
+     "avg": 3200000.0
+    },
+    {
+     "merchant": "Sewa Rumah Contoh",
+     "count": 1,
+     "total": 2750000.0,
+     "avg": 2750000.0
+    },
+    {
+     "merchant": "Pak Kos Contoh",
+     "count": 1,
+     "total": 2500000.0,
+     "avg": 2500000.0
+    },
+    {
+     "merchant": "Kost Mawar",
+     "count": 1,
+     "total": 1800000.0,
+     "avg": 1800000.0
+    },
+    {
+     "merchant": "Kos Putri Melati",
+     "count": 1,
+     "total": 1500000.0,
+     "avg": 1500000.0
+    }
+   ],
+   "by_count": [
+    {
+     "merchant": "Sewa Apartemen Contoh",
+     "count": 1,
+     "total": 3200000.0,
+     "avg": 3200000.0
+    },
+    {
+     "merchant": "Sewa Rumah Contoh",
+     "count": 1,
+     "total": 2750000.0,
+     "avg": 2750000.0
+    },
+    {
+     "merchant": "Pak Kos Contoh",
+     "count": 1,
+     "total": 2500000.0,
+     "avg": 2500000.0
+    },
+    {
+     "merchant": "Kost Mawar",
+     "count": 1,
+     "total": 1800000.0,
+     "avg": 1800000.0
+    },
+    {
+     "merchant": "Kos Putri Melati",
+     "count": 1,
+     "total": 1500000.0,
+     "avg": 1500000.0
+    }
+   ]
+  },
+  "top_transfers": {
+   "out_by_total": [
+    {
+     "name": "Tarik tunai (ATM)",
+     "count": 6,
+     "total": 2500000.0,
+     "avg": 416666.67,
+     "share": 0.3331
+    },
+    {
+     "name": "Bibit Reksa Dana",
+     "count": 1,
+     "total": 1000000.0,
+     "avg": 1000000.0,
+     "share": 0.1332
+    },
+    {
+     "name": "Ajaib Sekuritas",
+     "count": 1,
+     "total": 500000.0,
+     "avg": 500000.0,
+     "share": 0.0666
+    },
+    {
+     "name": "Budi Santoso",
+     "count": 1,
+     "total": 500000.0,
+     "avg": 500000.0,
+     "share": 0.0666
+    },
+    {
+     "name": "Transfer lainnya",
+     "count": 4,
+     "total": 495000.0,
+     "avg": 123750.0,
+     "share": 0.066
+    }
+   ],
+   "out_by_count": [
+    {
+     "name": "Tarik tunai (ATM)",
+     "count": 6,
+     "total": 2500000.0,
+     "avg": 416666.67,
+     "share": 0.3331
+    },
+    {
+     "name": "Transfer lainnya",
+     "count": 4,
+     "total": 495000.0,
+     "avg": 123750.0,
+     "share": 0.066
+    },
+    {
+     "name": "Bibit Reksa Dana",
+     "count": 1,
+     "total": 1000000.0,
+     "avg": 1000000.0,
+     "share": 0.1332
+    },
+    {
+     "name": "Ajaib Sekuritas",
+     "count": 1,
+     "total": 500000.0,
+     "avg": 500000.0,
+     "share": 0.0666
+    },
+    {
+     "name": "Budi Santoso",
+     "count": 1,
+     "total": 500000.0,
+     "avg": 500000.0,
+     "share": 0.0666
+    }
+   ],
+   "in_by_total": [],
+   "by_category": {
+    "savings_transfer": {
+     "out_by_total": [
+      {
+       "name": "Bibit Reksa Dana",
+       "count": 1,
+       "total": 1000000.0,
+       "avg": 1000000.0,
+       "share": 0.4301
+      },
+      {
+       "name": "Ajaib Sekuritas",
+       "count": 1,
+       "total": 500000.0,
+       "avg": 500000.0,
+       "share": 0.2151
+      },
+      {
+       "name": "Flip",
+       "count": 1,
+       "total": 300000.0,
+       "avg": 300000.0,
+       "share": 0.129
+      },
+      {
+       "name": "Topup Ovo",
+       "count": 1,
+       "total": 200000.0,
+       "avg": 200000.0,
+       "share": 0.086
+      },
+      {
+       "name": "Gopay Topup",
+       "count": 1,
+       "total": 150000.0,
+       "avg": 150000.0,
+       "share": 0.0645
+      }
+     ],
+     "in_by_total": []
+    },
+    "cash": {
+     "out_by_total": [
+      {
+       "name": "Tarik tunai (ATM)",
+       "count": 6,
+       "total": 2500000.0,
+       "avg": 416666.67,
+       "share": 1.0
+      }
+     ],
+     "in_by_total": []
+    },
+    "other_transfer": {
+     "out_by_total": [
+      {
+       "name": "Budi Santoso",
+       "count": 1,
+       "total": 500000.0,
+       "avg": 500000.0,
+       "share": 0.1866
+      },
+      {
+       "name": "Transfer lainnya",
+       "count": 4,
+       "total": 495000.0,
+       "avg": 123750.0,
+       "share": 0.1847
+      },
+      {
+       "name": "Ibu",
+       "count": 1,
+       "total": 400000.0,
+       "avg": 400000.0,
+       "share": 0.1493
+      },
+      {
+       "name": "Dewi Contoh",
+       "count": 1,
+       "total": 350000.0,
+       "avg": 350000.0,
+       "share": 0.1306
+      },
+      {
+       "name": "Siti",
+       "count": 1,
+       "total": 300000.0,
+       "avg": 300000.0,
+       "share": 0.1119
+      }
+     ],
+     "in_by_total": []
+    }
+   }
+  },
+  "small_spends": {
+   "threshold": 50000,
+   "count": 10,
+   "total": 286000.0,
+   "share_of_living": 0.0156
+  },
+  "fees": {
+   "count": 0,
+   "total": 0.0
+  },
+  "budget_503020": {
+   "needs": 16239000.0,
+   "wants": 2127990.0,
+   "savings": null,
+   "left_over": null,
+   "savings_transfers": 2325000.0,
+   "other_out": 5180000.0,
+   "basis": "total_out",
+   "basis_amount": 25871990.0,
+   "shares": {
+    "needs": 0.6277,
+    "wants": 0.0823,
+    "savings": null,
+    "savings_transfers": 0.0899,
+    "other_out": 0.2002
+   },
+   "targets": {
+    "needs": 0.5,
+    "wants": 0.3,
+    "savings": 0.2
+   },
+   "mapping": {
+    "needs": [
+     "groceries",
+     "bills",
+     "transport",
+     "health",
+     "housing"
+    ],
+    "wants": [
+     "eating_out",
+     "shopping",
+     "entertainment"
+    ],
+    "savings": [
+     "savings_transfer"
+    ],
+    "other": [
+     "people_transfer",
+     "cash",
+     "other_transfer"
+    ]
+   },
+   "income_monthly": null,
+   "income_source": null,
+   "target_amounts": null,
+   "actual_amounts": {
+    "needs": 16239000.0,
+    "wants": 2127990.0,
+    "savings": null
+   },
+   "left_over_monthly": null,
+   "savings_transfers_monthly": 2325000.0,
+   "other_out_monthly": 5180000.0,
+   "difference": null
+  },
+  "period": {
+   "start": "2026-09-01",
+   "end": "2026-09-29",
+   "days": 29,
+   "months_factor": 1.0
+  },
+  "per_month": {
+   "groceries": 1369500.0,
+   "bills": 1030000.0,
+   "transport": 577000.0,
+   "health": 1162500.0,
+   "housing": 12100000.0,
+   "eating_out": 393000.0,
+   "shopping": 1081000.0,
+   "entertainment": 653990.0,
+   "savings_transfer": 2325000.0,
+   "people_transfer": 0.0,
+   "cash": 2500000.0,
+   "other_transfer": 2680000.0
+  },
+  "highlights": [
+   {
+    "text": "Sewa dan hunian adalah kategori pengeluaran terbesar Anda, sebesar Rp 12.100.000 (66% dari biaya hidup).",
+    "impact_rp": 12100000.0
+   },
+   {
+    "text": "Rp 5.180.000 keluar ke keluarga dan teman, tarik tunai dan transfer lain. Ini ditampilkan sebagai uang keluar lainnya, bukan biaya hidup.",
+    "impact_rp": 5180000.0
+   },
+   {
+    "text": "Merchant teratas Anda adalah Sewa Apartemen Contoh: Rp 3.200.000 dari 1 pembayaran (sekitar Rp 3.200.000 per pembayaran).",
+    "impact_rp": 3200000.0
+   },
+   {
+    "text": "Anda memindahkan Rp 2.325.000 ke tabungan atau dompet digital sendiri. Ini dihitung sebagai tabungan, bukan pengeluaran.",
+    "impact_rp": 2325000.0
+   }
+  ],
+  "disclaimer": "Wawasan anggaran, bukan nasihat keuangan."
+ }
+}

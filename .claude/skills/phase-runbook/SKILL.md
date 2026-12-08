@@ -458,7 +458,7 @@ User decision: corrections live in the user's own browser (opt-in) and the serve
 
 *Phase 11 status (2026-10-25): build, 11.5 and commits are done (4da7156, ebde69a). The user chose to **defer** the September re-review and the October out-of-month check (it stays on the roadmap as "Model check"). Phase 11 is closed for development; roadmap item 1 (in-app retraining) was delivered by 11.5.*
 
-## Phase 12: privacy and security hardening (roadmap item 2; approved 2026-10-25, building)
+## Phase 12: privacy and security hardening (roadmap item 2; DONE 2026-10-25, commit b7a21da; Dependabot started its first update runs right after the push)
 Goal: let the browser itself enforce "this page only talks to itself and the local API", stop financial responses from being cached, and keep dependencies patched automatically. No behaviour changes.
 
 **Frontend (Next.js) response headers:**
@@ -494,6 +494,45 @@ Goal: let the browser itself enforce "this page only talks to itself and the loc
 - [x] [auditor] Verify the headers via curl, the tests, and the CSP strictness. *(2026-10-25: 9/9 pass, 335 tests twice; check-csp fails on a loosened copy (6 problems); live API headers correct; no-store only on classify/insights/report (incl. 422 and preflight); Dependabot as specified; no dependency changes.)*
 - [x] [builder] *(2026-10-25: nonce via Next 16 `proxy.ts` (Node runtime) + 'strict-dynamic', no unsafe-inline/eval in prod; API origin baked at build for Docker (the bug was found and fixed); backend ASGI header middleware; no-store on data endpoints incl. errors; dependabot.yml; check:csp in CI; 335 tests.)*
 - [ ] [PM] Browser walkthrough: zero CSP console errors in all flows; ask before commit. *(Done 2026-10-25 on the real ports 3000/8000. Headers verified with curl on both servers (CSP nonce + strict-dynamic, connect-src self + 127.0.0.1:8000; API nosniff/no-referrer/CSP 'none'/CORP same-site/no-store + CORS OK). Browser: synthetic PDF upload, category panel, relabel + insights re-fetch, IndexedDB corrections → 0 violations, 0 console errors. A deliberate fetch to example.com was blocked by connect-src. Theme/lang pre-paint OK; 11/11 scripts carry the nonce. Waiting on the auditor + the user's commit OK.)*
+
+## Phase 13: static demo on GitHub Pages (roadmap item 3; approved 2026-10-30, building)
+Goal: a public, click-through demo of the full UI that **cannot process anyone's real data**. There's no backend, no uploads leave the browser, and all data is synthetic and precomputed.
+
+**Conflicts with CLAUDE.md:** "Self-hosting only; no hosted deployment". This needs an explicit, narrow exception (decision S1): *a static, demo-only site with canned synthetic data; it never accepts, processes or transmits user files.*
+
+**Design:**
+- **A demo build of the same frontend:** `NEXT_PUBLIC_DEMO=1` with a separate demo config: Next `output: 'export'`, `basePath` = the repo name, no proxy/middleware (static export can't run it), and no API URL at all.
+- **Canned data:** `backend/scripts/export_demo_fixtures.py` runs the real classifier on the **synthetic** sample CSV and the synthetic BCA fixture only (it never touches data/raw or data/labels), and writes classify/insights JSON for EN and ID plus sample CSV/XLSX/PDF reports into `frontend/public/demo/`. A test asserts it only reads those two synthetic sources.
+- **Demo mode in `lib/api.ts`:** uploads are replaced by "Try sample statement (CSV)" / "Try sample BCA PDF" buttons.
+  - If someone drops their own file, the demo says "This demo doesn't process files. Self-host the app to use your own statements" and never reads or sends the file.
+  - Edits still update the chart, list and 50/30/20 client-side. Insights show the precomputed values with a "demo" note.
+  - Report downloads serve the precomputed synthetic files.
+  - "Remember my corrections" is hidden. Only lang/theme use localStorage.
+- **A visible banner:** "Demo with synthetic data. Nothing here leaves your browser. Self-host for your own statements →" (link to the repo/README).
+- **CSP without headers** (GitHub Pages can't set them): a postbuild script injects a `<meta http-equiv="Content-Security-Policy">` into every exported HTML page, with `script-src 'self'` + sha256 hashes of the inline scripts, `connect-src 'self'`, `object-src 'none'`, `base-uri 'self'`, `form-action 'none'`. (`frame-ancestors` isn't possible via meta, so that's documented.)
+- **Deploy:** `.github/workflows/pages.yml` (build the demo → upload-pages-artifact → deploy-pages), with `permissions: pages: write, id-token: write, contents: read`. **You** enable Pages once (Settings → Pages → Source: GitHub Actions).
+- **Checks** (`check:demo`, run in CI):
+  - the demo build contains no API origin and no `fetch` to anything but same-origin `/demo/…`;
+  - every HTML page has the meta CSP and its hashes match;
+  - the fixtures contain only synthetic data (no 10+ digit runs except the known synthetic ones);
+  - no IndexedDB code path is reachable in demo.
+- **Docs:** README "Live demo" link + badge; PRIVACY.md "The public demo uses synthetic data only and has no backend"; CHANGELOG.
+
+**Decisions:**
+- **S1:** approve the narrow demo-only hosting exception in CLAUDE.md.
+- **S2:** deploy on every push to main (paths frontend/** and the demo fixtures), or manually.
+
+**Checklist:**
+- [x] [You] S1, S2. *(2026-10-26: S1 = the demo-only hosting exception is approved (CLAUDE.md updated); S2 = deploy on push to main.)*
+- [x] [You] Approve the start of the build. *(2026-10-30)*
+- [x] [builder] *(2026-10-30: 343 tests. Demo via turbopack aliases (api/labelsStore → demo stand-ins) + output export + basePath; proxy skipped; deterministic fixtures (14 files, 208 KB); meta CSP with hashes (16 inline scripts), placed after charset; pages.yml + a ci.yml demo job; out/ is 1.56 MB. Deviation: the 50/30/20 strip stays at the precomputed values on relabel, with a note.)*
+- [x] [auditor] *(9/9 pass. Fixture provenance is enforced by an audit-hook test; the demo has no fetch except same-origin /demo/; DemoUpload never reads files; check-demo assertions are solid. One first-run flake in `test_upload_writes_no_files`.)*
+- [x] [PM] *(Local static walkthrough at 375 px: banner, sample buttons; a dropped file is refused with 0 file reads; the sample loads from the same-origin JSON; all requests go to the same origin; 0 CSP violations; no horizontal scroll. Normal build restored (ƒ Proxy, standalone).)*
+  - *Root cause of the flake: `SKIP_DIRS` in test_api.py lacks `out`, and the PM's `build:demo` wrote `frontend/out/` while the auditor's first run was walking the project tree. Proposed fix: add "out" to SKIP_DIRS. Also optional: add `frontend/public/demo` + `frontend/out` to the root `.dockerignore`.*
+- [ ] [builder] Fixtures script + demo mode + static export config + meta CSP postbuild + pages.yml + check:demo + docs.
+- [ ] [auditor] Verify: no API/backends in the demo build; synthetic-only fixtures; CSP meta hashes; the normal (self-host) build is unchanged; tests.
+- [ ] [PM] Local walkthrough of the static export (serve `out/` locally) in EN/ID, light/dark, desktop/phone; confirm no network requests except same-origin static files; ask before commit.
+- [ ] [You] Enable GitHub Pages (Source: GitHub Actions) after the commit; then the PM checks the live URL.
 
 ## Roadmap (PINNED, not started; only after Phase 11 is done)
 0. **Model check (deferred by the user 2026-10-25):** re-review September in-app with Remember on, then the October out-of-month test + threshold decision.

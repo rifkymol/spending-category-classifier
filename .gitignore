@@ -14,3 +14,6 @@ frontend/.next/
 frontend/.env*.local
 frontend/next-env.d.ts
 frontend/tsconfig.tsbuildinfo
+
+# The static demo build (npm run build:demo)
+frontend/out/

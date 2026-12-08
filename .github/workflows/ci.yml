@@ -53,6 +53,28 @@ jobs:
       - run: npm run build
       - run: npx tsc --noEmit -p .
 
+  demo:
+    name: Static demo build and checks
+    runs-on: ubuntu-latest
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      # The same steps as pages.yml, without deploying (the fixtures themselves are checked by
+      # backend/tests/test_demo_fixtures.py in the backend job).
+      - run: npm run build:demo
+      - run: node scripts/demo-csp.mjs
+      - run: npm run check:demo
+
   docker:
     name: Docker images build
     runs-on: ubuntu-latest

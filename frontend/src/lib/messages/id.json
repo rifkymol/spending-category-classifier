@@ -212,5 +212,19 @@
   "sections.topMerchant": "merchant teratas {name}",
   "sections.toReview": "{count} perlu ditinjau",
 
-  "picker.other": "Lainnya"
+  "picker.other": "Lainnya",
+
+  "demo.banner": "Demo dengan data sintetis. Tidak ada yang keluar dari browser Anda.",
+  "demo.bannerLink": "Pasang sendiri untuk laporan rekening Anda →",
+  "demo.heading": "Coba demonya",
+  "demo.sub": "Pilih contoh sintetis. Semua nama dan angka di dalamnya rekaan.",
+  "demo.privacy": "Berjalan di browser Anda, tanpa server",
+  "demo.tryCsv": "Coba contoh CSV",
+  "demo.tryCsvNote": "81 transaksi dari ekspor CSV, hanya pengeluaran",
+  "demo.tryPdf": "Coba contoh PDF BCA",
+  "demo.tryPdfNote": "E-statement BCA dengan gaji, jadi tampilan 50/30/20 punya pemasukan",
+  "demo.ownFile": "Punya laporan rekening sendiri? Tarik file ke sini atau klik.",
+  "demo.noFiles": "Demo ini tidak memproses file. Pasang aplikasinya sendiri untuk memakai laporan rekening Anda.",
+  "demo.loadError": "Contoh tidak bisa dimuat. Silakan coba lagi.",
+  "demo.note": "Demo: wawasan, tampilan 50/30/20 dan laporan mencerminkan contoh aslinya. Perubahan Anda memperbarui total, grafik dan daftar."
 }
